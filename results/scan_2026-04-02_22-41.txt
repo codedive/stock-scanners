@@ -1,0 +1,38 @@
+============================================================
+  DAILY STOCK SCANNER — 2026-04-02 22:41
+============================================================
+
+  TOP BUY SIGNALS — 5 stock(s) found
+
+  #1  PG      Score:  7  ★★★☆☆  $143.24 (-0.59%)
+       RSI: 27.5  |  Stoch: 10.8  |  Vol: 0.2x avg
+       • RSI 27.5 — STRONGLY OVERSOLD (<30)
+       • MA — Bull trend active (50MA > 200MA)
+       • Stochastic 10.8/16.7 — OVERSOLD (<20)
+
+  #2  SOFI    Score:  7  ★★★☆☆  $15.71 (+0.51%)
+       RSI: 25.4  |  Stoch: 23.5  |  Vol: 0.5x avg
+       • RSI 25.4 — STRONGLY OVERSOLD (<30)
+       • MACD — BULLISH CROSSOVER (histogram flipped positive)
+       • BB — Price near lower band (bottom 25%)
+
+  #3  KLAC    Score:  6  ★★☆☆☆  $1507.34 (-0.82%)
+       RSI: 58.8  |  Stoch: 63.9  |  Vol: 0.3x avg
+       • MACD — BULLISH CROSSOVER (histogram flipped positive)
+       • MA — Bull trend active (50MA > 200MA)
+       • Price above 50-day MA ($1474.20)
+
+  #4  GOOGL   Score:  5  ★★☆☆☆  $295.54 (-0.62%)
+       RSI: 45.5  |  Stoch: 58.1  |  Vol: 0.4x avg
+       • MACD — BULLISH CROSSOVER (histogram flipped positive)
+       • MA — Bull trend active (50MA > 200MA)
+
+  #5  TSLA    Score:  5  ★★☆☆☆  $364.92 (-4.28%)
+       RSI: 39.9  |  Stoch: 24.8  |  Vol: 0.7x avg
+       • RSI 39.9 — Oversold (<40)
+       • BB — Price near lower band (bottom 25%)
+       • MA — Bull trend active (50MA > 200MA)
+
+============================================================
+  Scanned: 40 stocks | Signals: 5 | Min score: 5
+============================================================

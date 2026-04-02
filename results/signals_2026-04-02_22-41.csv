@@ -1,0 +1,6 @@
+Symbol,Score,Price,Change%,RSI,Stoch_K,Vol_Ratio,Signals
+PG,7,143.245,-0.59,27.51,10.79,0.23,RSI 27.5 — STRONGLY OVERSOLD (<30) | MA — Bull trend active (50MA > 200MA) | Stochastic 10.8/16.7 — OVERSOLD (<20)
+SOFI,7,15.71,0.51,25.42,23.46,0.5,RSI 25.4 — STRONGLY OVERSOLD (<30) | MACD — BULLISH CROSSOVER (histogram flipped positive) | BB — Price near lower band (bottom 25%)
+KLAC,6,1507.345,-0.82,58.75,63.9,0.29,MACD — BULLISH CROSSOVER (histogram flipped positive) | MA — Bull trend active (50MA > 200MA) | Price above 50-day MA ($1474.20)
+GOOGL,5,295.54,-0.62,45.5,58.05,0.38,MACD — BULLISH CROSSOVER (histogram flipped positive) | MA — Bull trend active (50MA > 200MA)
+TSLA,5,364.925,-4.28,39.92,24.78,0.71,RSI 39.9 — Oversold (<40) | BB — Price near lower band (bottom 25%) | MA — Bull trend active (50MA > 200MA)

@@ -1,0 +1,11 @@
+Symbol,Market,Score,Price,Change%,RSI,Stoch_K,Vol_Ratio,Signals
+DRREDDY.NS,NSE,10,1217.3,0.6366,32.1452,29.3286,1.8643,RSI 32.1 — Oversold (<40) | BB — Price BELOW lower band ($1220.45) — oversold | MA — RECENT GOLDEN CROSS (50MA crossed above 200MA) | Volume spike — 1.9x average | Stochastic — Bullish crossover (29.3 crossed above D)
+SUNPHARMA.NS,NSE,9,1693.6,-2.0191,28.2616,34.4569,1.2891,RSI 28.3 — STRONGLY OVERSOLD (<30) | BB — Price BELOW lower band ($1711.13) — oversold | MA — Bull trend active (50MA > 200MA) | Stochastic — Bullish crossover (34.5 crossed above D)
+NTPC.NS,NSE,9,359.65,-1.3712,35.3791,18.0,1.1171,RSI 35.4 — Oversold (<40) | BB — Price BELOW lower band ($361.96) — oversold | MA — Bull trend active (50MA > 200MA) | Stochastic 18.0/11.0 — OVERSOLD (<20)
+VOLTAS.BO,BSE,8,1235.8,-1.1834,26.7845,16.8,1.4687,RSI 26.8 — STRONGLY OVERSOLD (<30) | BB — Price near lower band (bottom 25%) | MA — Bull trend active (50MA > 200MA) | Stochastic 16.8/15.2 — OVERSOLD (<20)
+CIPLA.NS,NSE,7,1192.4,-0.2927,19.0519,15.1705,1.9682,RSI 19.1 — STRONGLY OVERSOLD (<30) | BB — Price near lower band (bottom 25%) | Volume spike — 2.0x average | Stochastic 15.2/7.9 — OVERSOLD (<20)
+HAVELLS.BO,BSE,6,1180.85,-0.3922,23.9115,17.1151,0.541,RSI 23.9 — STRONGLY OVERSOLD (<30) | BB — Price near lower band (bottom 25%) | Stochastic 17.1/8.2 — OVERSOLD (<20)
+GOOGL,US,5,296.02,-0.4607,45.7941,59.2418,0.4255,MACD — BULLISH CROSSOVER (histogram flipped positive) | MA — Bull trend active (50MA > 200MA)
+TSLA,US,5,364.32,-4.4432,39.7373,23.6092,0.7522,RSI 39.7 — Oversold (<40) | BB — Price near lower band (bottom 25%) | MA — Bull trend active (50MA > 200MA)
+HDFCBANK.NS,NSE,5,750.9,1.1654,33.6997,19.8364,0.8194,RSI 33.7 — Oversold (<40) | BB — Price near lower band (bottom 25%) | Stochastic 19.8/12.1 — OVERSOLD (<20)
+PIDILITIND.BO,BSE,5,1272.5,-2.5651,34.3501,3.1704,1.0312,RSI 34.4 — Oversold (<40) | BB — Price near lower band (bottom 25%) | Stochastic 3.2/8.9 — OVERSOLD (<20)

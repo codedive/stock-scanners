@@ -1,0 +1,53 @@
+{
+    "stocks": [
+        "AAPL", "MSFT", "GOOGL", "AMZN", "NVDA",
+        "META", "TSLA", "JPM", "AMD", "INTC",
+        "JNJ", "V", "HD", "NFLX", "BAC",
+        "XOM", "CRM", "MU", "SMCI", "COIN",
+
+        "RELIANCE.NS", "TCS.NS", "HDFCBANK.NS", "INFY.NS", "ICICIBANK.NS",
+        "SBIN.NS", "BHARTIARTL.NS", "ITC.NS", "KOTAKBANK.NS", "LT.NS",
+        "HCLTECH.NS", "AXISBANK.NS", "WIPRO.NS", "MARUTI.NS", "TATAMOTORS.NS",
+        "ADANIENT.NS", "TITAN.NS", "BAJFINANCE.NS", "SUNPHARMA.NS", "DRREDDY.NS",
+        "CIPLA.NS", "TECHM.NS", "HINDUNILVR.NS", "NTPC.NS", "TATASTEEL.NS",
+
+        "PIDILITIND.BO", "HAVELLS.BO", "MARICO.BO", "VOLTAS.BO", "MUTHOOTFIN.BO"
+    ],
+
+    "telegram": {
+        "enabled": false,
+        "bot_token": "YOUR_BOT_TOKEN_HERE",
+        "chat_id": "YOUR_CHAT_ID_HERE"
+    },
+
+    "desktop_notification": true,
+    "min_signal_score": 7,
+    "scan_interval_minutes": 15,
+    "data_period": "1y",
+    "save_results": true,
+    "results_folder": "results",
+
+    "indicators": {
+        "rsi_period": 14,
+        "rsi_oversold": 30,
+        "rsi_moderate": 40,
+        "macd_fast": 12,
+        "macd_slow": 26,
+        "macd_signal": 9,
+        "bb_period": 20,
+        "bb_std": 2.0,
+        "ma_short": 50,
+        "ma_long": 200,
+        "volume_period": 20,
+        "volume_spike_multiplier": 1.5,
+        "stoch_k_period": 14,
+        "stoch_d_period": 3,
+        "stoch_oversold": 20,
+        "ema_fast": 9,
+        "ema_slow": 21,
+        "atr_period": 14,
+        "atr_stop_multiplier": 2.0,
+        "atr_target_multiplier": 3.0,
+        "rsi_divergence_lookback": 20
+    }
+}

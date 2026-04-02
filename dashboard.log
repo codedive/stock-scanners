@@ -1,0 +1,288 @@
+22:55:49 [INFO] Scheduler: scan every 15 min — first scan starting now
+22:55:49 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.153:5000
+22:55:49 [INFO] [33mPress CTRL+C to quit[0m
+22:56:13 [ERROR] HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: TATAMOTORS.NS"}}}
+22:56:14 [ERROR] $TATAMOTORS.NS: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+22:56:14 [WARNING] TATAMOTORS.NS: No data returned (possibly delisted).
+22:56:25 [INFO] Scan done — 9 signal(s) from 50 stocks.
+22:56:25 [INFO] CSV saved → results/signals_2026-04-02_22-56.csv
+22:56:25 [INFO] Desktop notification sent via plyer.
+22:57:11 [INFO] 127.0.0.1 - - [02/Apr/2026 22:57:11] "GET / HTTP/1.1" 200 -
+22:57:17 [INFO] 127.0.0.1 - - [02/Apr/2026 22:57:17] "GET / HTTP/1.1" 200 -
+22:57:44 [INFO] 127.0.0.1 - - [02/Apr/2026 22:57:44] "GET / HTTP/1.1" 200 -
+22:57:44 [INFO] 127.0.0.1 - - [02/Apr/2026 22:57:44] "GET /api/state HTTP/1.1" 200 -
+22:57:44 [INFO] 127.0.0.1 - - [02/Apr/2026 22:57:44] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+22:57:49 [INFO] 127.0.0.1 - - [02/Apr/2026 22:57:49] "GET /api/state HTTP/1.1" 200 -
+22:57:54 [INFO] 127.0.0.1 - - [02/Apr/2026 22:57:54] "GET /api/state HTTP/1.1" 200 -
+22:57:59 [INFO] 127.0.0.1 - - [02/Apr/2026 22:57:59] "GET /api/state HTTP/1.1" 200 -
+22:58:04 [INFO] 127.0.0.1 - - [02/Apr/2026 22:58:04] "GET /api/state HTTP/1.1" 200 -
+22:58:09 [INFO] 127.0.0.1 - - [02/Apr/2026 22:58:09] "GET /api/state HTTP/1.1" 200 -
+22:58:14 [INFO] 127.0.0.1 - - [02/Apr/2026 22:58:14] "GET /api/state HTTP/1.1" 200 -
+22:58:19 [INFO] 127.0.0.1 - - [02/Apr/2026 22:58:19] "GET /api/state HTTP/1.1" 200 -
+22:58:24 [INFO] 127.0.0.1 - - [02/Apr/2026 22:58:24] "GET /api/state HTTP/1.1" 200 -
+22:58:29 [INFO] 127.0.0.1 - - [02/Apr/2026 22:58:29] "GET /api/state HTTP/1.1" 200 -
+22:58:34 [INFO] 127.0.0.1 - - [02/Apr/2026 22:58:34] "GET /api/state HTTP/1.1" 200 -
+22:58:39 [INFO] 127.0.0.1 - - [02/Apr/2026 22:58:39] "GET /api/state HTTP/1.1" 200 -
+22:58:44 [INFO] 127.0.0.1 - - [02/Apr/2026 22:58:44] "GET /api/state HTTP/1.1" 200 -
+22:58:49 [INFO] 127.0.0.1 - - [02/Apr/2026 22:58:49] "GET /api/state HTTP/1.1" 200 -
+22:58:54 [INFO] 127.0.0.1 - - [02/Apr/2026 22:58:54] "GET /api/state HTTP/1.1" 200 -
+22:58:59 [INFO] 127.0.0.1 - - [02/Apr/2026 22:58:59] "GET /api/state HTTP/1.1" 200 -
+22:59:04 [INFO] 127.0.0.1 - - [02/Apr/2026 22:59:04] "GET /api/state HTTP/1.1" 200 -
+22:59:09 [INFO] 127.0.0.1 - - [02/Apr/2026 22:59:09] "GET /api/state HTTP/1.1" 200 -
+22:59:13 [INFO] 127.0.0.1 - - [02/Apr/2026 22:59:13] "POST /api/scan HTTP/1.1" 200 -
+22:59:14 [INFO] 127.0.0.1 - - [02/Apr/2026 22:59:14] "GET /api/state HTTP/1.1" 200 -
+22:59:14 [INFO] 127.0.0.1 - - [02/Apr/2026 22:59:14] "GET /api/state HTTP/1.1" 200 -
+22:59:19 [INFO] 127.0.0.1 - - [02/Apr/2026 22:59:19] "GET /api/state HTTP/1.1" 200 -
+22:59:24 [INFO] 127.0.0.1 - - [02/Apr/2026 22:59:24] "GET /api/state HTTP/1.1" 200 -
+22:59:29 [INFO] 127.0.0.1 - - [02/Apr/2026 22:59:29] "GET /api/state HTTP/1.1" 200 -
+22:59:34 [ERROR] HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: TATAMOTORS.NS"}}}
+22:59:34 [INFO] 127.0.0.1 - - [02/Apr/2026 22:59:34] "GET /api/state HTTP/1.1" 200 -
+22:59:35 [ERROR] $TATAMOTORS.NS: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+22:59:35 [WARNING] TATAMOTORS.NS: No data returned (possibly delisted).
+22:59:39 [INFO] 127.0.0.1 - - [02/Apr/2026 22:59:39] "GET /api/state HTTP/1.1" 200 -
+22:59:44 [INFO] 127.0.0.1 - - [02/Apr/2026 22:59:44] "GET /api/state HTTP/1.1" 200 -
+22:59:44 [INFO] Scan done — 9 signal(s) from 50 stocks.
+22:59:44 [INFO] CSV saved → results/signals_2026-04-02_22-59.csv
+22:59:44 [INFO] Desktop notification sent via plyer.
+22:59:49 [INFO] 127.0.0.1 - - [02/Apr/2026 22:59:49] "GET /api/state HTTP/1.1" 200 -
+22:59:54 [INFO] 127.0.0.1 - - [02/Apr/2026 22:59:54] "GET /api/state HTTP/1.1" 200 -
+22:59:59 [INFO] 127.0.0.1 - - [02/Apr/2026 22:59:59] "GET /api/state HTTP/1.1" 200 -
+23:00:04 [INFO] 127.0.0.1 - - [02/Apr/2026 23:00:04] "GET /api/state HTTP/1.1" 200 -
+23:00:09 [INFO] 127.0.0.1 - - [02/Apr/2026 23:00:09] "GET /api/state HTTP/1.1" 200 -
+23:00:14 [INFO] 127.0.0.1 - - [02/Apr/2026 23:00:14] "GET /api/state HTTP/1.1" 200 -
+23:00:19 [INFO] 127.0.0.1 - - [02/Apr/2026 23:00:19] "GET /api/state HTTP/1.1" 200 -
+23:00:24 [INFO] 127.0.0.1 - - [02/Apr/2026 23:00:24] "GET /api/state HTTP/1.1" 200 -
+23:00:29 [INFO] 127.0.0.1 - - [02/Apr/2026 23:00:29] "GET /api/state HTTP/1.1" 200 -
+23:00:34 [INFO] 127.0.0.1 - - [02/Apr/2026 23:00:34] "GET /api/state HTTP/1.1" 200 -
+23:00:39 [INFO] 127.0.0.1 - - [02/Apr/2026 23:00:39] "GET /api/state HTTP/1.1" 200 -
+23:00:44 [INFO] 127.0.0.1 - - [02/Apr/2026 23:00:44] "GET /api/state HTTP/1.1" 200 -
+23:00:49 [INFO] 127.0.0.1 - - [02/Apr/2026 23:00:49] "GET /api/state HTTP/1.1" 200 -
+23:00:54 [INFO] 127.0.0.1 - - [02/Apr/2026 23:00:54] "GET /api/state HTTP/1.1" 200 -
+23:00:59 [INFO] 127.0.0.1 - - [02/Apr/2026 23:00:59] "GET /api/state HTTP/1.1" 200 -
+23:01:05 [INFO] 127.0.0.1 - - [02/Apr/2026 23:01:05] "GET /api/state HTTP/1.1" 200 -
+23:01:09 [INFO] 127.0.0.1 - - [02/Apr/2026 23:01:09] "GET /api/state HTTP/1.1" 200 -
+23:01:15 [INFO] 127.0.0.1 - - [02/Apr/2026 23:01:15] "GET /api/state HTTP/1.1" 200 -
+23:01:19 [INFO] 127.0.0.1 - - [02/Apr/2026 23:01:19] "GET /api/state HTTP/1.1" 200 -
+23:01:25 [INFO] 127.0.0.1 - - [02/Apr/2026 23:01:25] "GET /api/state HTTP/1.1" 200 -
+23:01:29 [INFO] 127.0.0.1 - - [02/Apr/2026 23:01:29] "GET /api/state HTTP/1.1" 200 -
+23:01:34 [INFO] 127.0.0.1 - - [02/Apr/2026 23:01:34] "GET /api/state HTTP/1.1" 200 -
+23:01:39 [INFO] 127.0.0.1 - - [02/Apr/2026 23:01:39] "GET /api/state HTTP/1.1" 200 -
+23:01:44 [INFO] 127.0.0.1 - - [02/Apr/2026 23:01:44] "GET /api/state HTTP/1.1" 200 -
+23:01:48 [INFO] 127.0.0.1 - - [02/Apr/2026 23:01:48] "GET / HTTP/1.1" 200 -
+23:01:49 [INFO] 127.0.0.1 - - [02/Apr/2026 23:01:49] "GET /api/state HTTP/1.1" 200 -
+23:01:49 [INFO] 127.0.0.1 - - [02/Apr/2026 23:01:49] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+23:01:49 [INFO] 127.0.0.1 - - [02/Apr/2026 23:01:49] "GET /api/state HTTP/1.1" 200 -
+23:01:54 [INFO] 127.0.0.1 - - [02/Apr/2026 23:01:54] "GET /api/state HTTP/1.1" 200 -
+23:01:54 [INFO] 127.0.0.1 - - [02/Apr/2026 23:01:54] "GET /api/state HTTP/1.1" 200 -
+23:01:59 [INFO] 127.0.0.1 - - [02/Apr/2026 23:01:59] "GET /api/state HTTP/1.1" 200 -
+23:01:59 [INFO] 127.0.0.1 - - [02/Apr/2026 23:01:59] "GET /api/state HTTP/1.1" 200 -
+23:02:04 [INFO] 127.0.0.1 - - [02/Apr/2026 23:02:04] "GET /api/state HTTP/1.1" 200 -
+23:02:04 [INFO] 127.0.0.1 - - [02/Apr/2026 23:02:04] "GET /api/state HTTP/1.1" 200 -
+23:02:09 [INFO] 127.0.0.1 - - [02/Apr/2026 23:02:09] "GET /api/state HTTP/1.1" 200 -
+23:02:09 [INFO] 127.0.0.1 - - [02/Apr/2026 23:02:09] "GET /api/state HTTP/1.1" 200 -
+23:02:14 [INFO] 127.0.0.1 - - [02/Apr/2026 23:02:14] "GET /api/state HTTP/1.1" 200 -
+23:02:15 [INFO] 127.0.0.1 - - [02/Apr/2026 23:02:15] "GET /api/state HTTP/1.1" 200 -
+23:02:19 [INFO] 127.0.0.1 - - [02/Apr/2026 23:02:19] "GET /api/state HTTP/1.1" 200 -
+23:02:19 [INFO] 127.0.0.1 - - [02/Apr/2026 23:02:19] "GET /api/state HTTP/1.1" 200 -
+23:02:24 [INFO] 127.0.0.1 - - [02/Apr/2026 23:02:24] "GET /api/state HTTP/1.1" 200 -
+23:02:25 [INFO] 127.0.0.1 - - [02/Apr/2026 23:02:25] "GET /api/state HTTP/1.1" 200 -
+23:02:29 [INFO] 127.0.0.1 - - [02/Apr/2026 23:02:29] "GET /api/state HTTP/1.1" 200 -
+23:02:29 [INFO] 127.0.0.1 - - [02/Apr/2026 23:02:29] "GET /api/state HTTP/1.1" 200 -
+23:02:34 [INFO] 127.0.0.1 - - [02/Apr/2026 23:02:34] "GET /api/state HTTP/1.1" 200 -
+23:02:35 [INFO] 127.0.0.1 - - [02/Apr/2026 23:02:35] "GET /api/state HTTP/1.1" 200 -
+23:02:39 [INFO] 127.0.0.1 - - [02/Apr/2026 23:02:39] "GET /api/state HTTP/1.1" 200 -
+23:02:39 [INFO] 127.0.0.1 - - [02/Apr/2026 23:02:39] "GET /api/state HTTP/1.1" 200 -
+23:02:44 [INFO] 127.0.0.1 - - [02/Apr/2026 23:02:44] "GET /api/state HTTP/1.1" 200 -
+23:02:44 [INFO] 127.0.0.1 - - [02/Apr/2026 23:02:44] "GET /api/state HTTP/1.1" 200 -
+23:02:49 [INFO] 127.0.0.1 - - [02/Apr/2026 23:02:49] "GET /api/state HTTP/1.1" 200 -
+23:02:49 [INFO] 127.0.0.1 - - [02/Apr/2026 23:02:49] "GET /api/state HTTP/1.1" 200 -
+23:02:54 [INFO] 127.0.0.1 - - [02/Apr/2026 23:02:54] "GET /api/state HTTP/1.1" 200 -
+23:02:54 [INFO] 127.0.0.1 - - [02/Apr/2026 23:02:54] "GET /api/state HTTP/1.1" 200 -
+23:02:59 [INFO] 127.0.0.1 - - [02/Apr/2026 23:02:59] "GET /api/state HTTP/1.1" 200 -
+23:02:59 [INFO] 127.0.0.1 - - [02/Apr/2026 23:02:59] "GET /api/state HTTP/1.1" 200 -
+23:03:04 [INFO] 127.0.0.1 - - [02/Apr/2026 23:03:04] "GET /api/state HTTP/1.1" 200 -
+23:03:04 [INFO] 127.0.0.1 - - [02/Apr/2026 23:03:04] "GET /api/state HTTP/1.1" 200 -
+23:03:09 [INFO] 127.0.0.1 - - [02/Apr/2026 23:03:09] "GET /api/state HTTP/1.1" 200 -
+23:03:09 [INFO] 127.0.0.1 - - [02/Apr/2026 23:03:09] "GET /api/state HTTP/1.1" 200 -
+23:03:14 [INFO] 127.0.0.1 - - [02/Apr/2026 23:03:14] "GET /api/state HTTP/1.1" 200 -
+23:03:14 [INFO] 127.0.0.1 - - [02/Apr/2026 23:03:14] "GET /api/state HTTP/1.1" 200 -
+23:03:19 [INFO] 127.0.0.1 - - [02/Apr/2026 23:03:19] "GET /api/state HTTP/1.1" 200 -
+23:03:19 [INFO] 127.0.0.1 - - [02/Apr/2026 23:03:19] "GET /api/state HTTP/1.1" 200 -
+23:03:24 [INFO] 127.0.0.1 - - [02/Apr/2026 23:03:24] "GET /api/state HTTP/1.1" 200 -
+23:03:24 [INFO] 127.0.0.1 - - [02/Apr/2026 23:03:24] "GET /api/state HTTP/1.1" 200 -
+23:03:29 [INFO] 127.0.0.1 - - [02/Apr/2026 23:03:29] "GET /api/state HTTP/1.1" 200 -
+23:03:29 [INFO] 127.0.0.1 - - [02/Apr/2026 23:03:29] "GET /api/state HTTP/1.1" 200 -
+23:03:34 [INFO] 127.0.0.1 - - [02/Apr/2026 23:03:34] "GET /api/state HTTP/1.1" 200 -
+23:03:34 [INFO] 127.0.0.1 - - [02/Apr/2026 23:03:34] "GET /api/state HTTP/1.1" 200 -
+23:03:39 [INFO] 127.0.0.1 - - [02/Apr/2026 23:03:39] "GET /api/state HTTP/1.1" 200 -
+23:03:39 [INFO] 127.0.0.1 - - [02/Apr/2026 23:03:39] "GET /api/state HTTP/1.1" 200 -
+23:03:59 [INFO] Scheduler: scan every 15 min — first scan starting now
+23:03:59 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.153:5000
+23:03:59 [INFO] [33mPress CTRL+C to quit[0m
+23:03:59 [INFO] 127.0.0.1 - - [02/Apr/2026 23:03:59] "GET /api/state HTTP/1.1" 200 -
+23:04:00 [INFO] 127.0.0.1 - - [02/Apr/2026 23:04:00] "GET /api/state HTTP/1.1" 200 -
+23:04:04 [INFO] 127.0.0.1 - - [02/Apr/2026 23:04:04] "GET /api/state HTTP/1.1" 200 -
+23:04:04 [INFO] 127.0.0.1 - - [02/Apr/2026 23:04:04] "GET /api/state HTTP/1.1" 200 -
+23:04:09 [INFO] 127.0.0.1 - - [02/Apr/2026 23:04:09] "GET /api/state HTTP/1.1" 200 -
+23:04:10 [INFO] 127.0.0.1 - - [02/Apr/2026 23:04:10] "GET /api/state HTTP/1.1" 200 -
+23:04:14 [INFO] 127.0.0.1 - - [02/Apr/2026 23:04:14] "GET /api/state HTTP/1.1" 200 -
+23:04:14 [INFO] 127.0.0.1 - - [02/Apr/2026 23:04:14] "GET /api/state HTTP/1.1" 200 -
+23:04:19 [INFO] 127.0.0.1 - - [02/Apr/2026 23:04:19] "GET /api/state HTTP/1.1" 200 -
+23:04:20 [INFO] 127.0.0.1 - - [02/Apr/2026 23:04:20] "GET /api/state HTTP/1.1" 200 -
+23:04:21 [ERROR] HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: TATAMOTORS.NS"}}}
+23:04:21 [ERROR] $TATAMOTORS.NS: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+23:04:21 [WARNING] TATAMOTORS.NS: No data returned (possibly delisted).
+23:04:24 [INFO] 127.0.0.1 - - [02/Apr/2026 23:04:24] "GET /api/state HTTP/1.1" 200 -
+23:04:24 [INFO] 127.0.0.1 - - [02/Apr/2026 23:04:24] "GET /api/state HTTP/1.1" 200 -
+23:04:29 [INFO] 127.0.0.1 - - [02/Apr/2026 23:04:29] "GET /api/state HTTP/1.1" 200 -
+23:04:30 [INFO] 127.0.0.1 - - [02/Apr/2026 23:04:30] "GET /api/state HTTP/1.1" 200 -
+23:04:30 [INFO] 127.0.0.1 - - [02/Apr/2026 23:04:30] "GET / HTTP/1.1" 200 -
+23:04:30 [INFO] Scan done — 10 signal(s) from 50 stocks.
+23:04:30 [INFO] CSV saved → results/signals_2026-04-02_23-04.csv
+23:04:30 [INFO] Desktop notification sent via plyer.
+23:04:34 [INFO] 127.0.0.1 - - [02/Apr/2026 23:04:34] "GET /api/state HTTP/1.1" 200 -
+23:04:34 [INFO] 127.0.0.1 - - [02/Apr/2026 23:04:34] "GET /api/state HTTP/1.1" 200 -
+23:04:39 [INFO] 127.0.0.1 - - [02/Apr/2026 23:04:39] "GET /api/state HTTP/1.1" 200 -
+23:04:40 [INFO] 127.0.0.1 - - [02/Apr/2026 23:04:40] "GET /api/state HTTP/1.1" 200 -
+23:04:43 [INFO] 127.0.0.1 - - [02/Apr/2026 23:04:43] "GET / HTTP/1.1" 200 -
+23:04:43 [INFO] 127.0.0.1 - - [02/Apr/2026 23:04:43] "GET /api/state HTTP/1.1" 200 -
+23:04:44 [INFO] 127.0.0.1 - - [02/Apr/2026 23:04:44] "GET /api/state HTTP/1.1" 200 -
+23:04:48 [INFO] 127.0.0.1 - - [02/Apr/2026 23:04:48] "GET /api/state HTTP/1.1" 200 -
+23:04:49 [INFO] 127.0.0.1 - - [02/Apr/2026 23:04:49] "GET /api/state HTTP/1.1" 200 -
+23:04:53 [INFO] 127.0.0.1 - - [02/Apr/2026 23:04:53] "GET /api/state HTTP/1.1" 200 -
+23:04:54 [INFO] 127.0.0.1 - - [02/Apr/2026 23:04:54] "GET /api/state HTTP/1.1" 200 -
+23:04:58 [INFO] 127.0.0.1 - - [02/Apr/2026 23:04:58] "GET /api/state HTTP/1.1" 200 -
+23:04:59 [INFO] 127.0.0.1 - - [02/Apr/2026 23:04:59] "GET /api/state HTTP/1.1" 200 -
+23:05:03 [INFO] 127.0.0.1 - - [02/Apr/2026 23:05:03] "GET /api/state HTTP/1.1" 200 -
+23:05:04 [INFO] 127.0.0.1 - - [02/Apr/2026 23:05:04] "GET /api/state HTTP/1.1" 200 -
+23:05:09 [INFO] 127.0.0.1 - - [02/Apr/2026 23:05:09] "GET /api/state HTTP/1.1" 200 -
+23:05:13 [INFO] 127.0.0.1 - - [02/Apr/2026 23:05:13] "GET /api/state HTTP/1.1" 200 -
+23:05:19 [INFO] 127.0.0.1 - - [02/Apr/2026 23:05:19] "GET /api/state HTTP/1.1" 200 -
+23:05:23 [INFO] 127.0.0.1 - - [02/Apr/2026 23:05:23] "GET /api/state HTTP/1.1" 200 -
+23:05:29 [INFO] 127.0.0.1 - - [02/Apr/2026 23:05:29] "GET /api/state HTTP/1.1" 200 -
+23:05:33 [INFO] 127.0.0.1 - - [02/Apr/2026 23:05:33] "GET /api/state HTTP/1.1" 200 -
+23:05:39 [INFO] 127.0.0.1 - - [02/Apr/2026 23:05:39] "GET /api/state HTTP/1.1" 200 -
+23:05:43 [INFO] 127.0.0.1 - - [02/Apr/2026 23:05:43] "GET /api/state HTTP/1.1" 200 -
+23:05:49 [INFO] 127.0.0.1 - - [02/Apr/2026 23:05:49] "GET /api/state HTTP/1.1" 200 -
+23:05:53 [INFO] 127.0.0.1 - - [02/Apr/2026 23:05:53] "GET /api/state HTTP/1.1" 200 -
+23:05:59 [INFO] 127.0.0.1 - - [02/Apr/2026 23:05:59] "GET /api/state HTTP/1.1" 200 -
+23:06:03 [INFO] 127.0.0.1 - - [02/Apr/2026 23:06:03] "GET /api/state HTTP/1.1" 200 -
+23:06:56 [INFO] 127.0.0.1 - - [02/Apr/2026 23:06:56] "GET /api/state HTTP/1.1" 200 -
+23:07:56 [INFO] 127.0.0.1 - - [02/Apr/2026 23:07:56] "GET /api/state HTTP/1.1" 200 -
+23:08:35 [INFO] 127.0.0.1 - - [02/Apr/2026 23:08:35] "GET /api/state HTTP/1.1" 200 -
+23:08:37 [INFO] 127.0.0.1 - - [02/Apr/2026 23:08:37] "GET / HTTP/1.1" 200 -
+23:08:37 [INFO] 127.0.0.1 - - [02/Apr/2026 23:08:37] "GET /api/state HTTP/1.1" 200 -
+23:08:42 [INFO] 127.0.0.1 - - [02/Apr/2026 23:08:42] "GET /api/state HTTP/1.1" 200 -
+23:08:47 [INFO] 127.0.0.1 - - [02/Apr/2026 23:08:47] "GET /api/state HTTP/1.1" 200 -
+23:08:52 [INFO] 127.0.0.1 - - [02/Apr/2026 23:08:52] "GET /api/state HTTP/1.1" 200 -
+23:08:57 [INFO] 127.0.0.1 - - [02/Apr/2026 23:08:57] "GET /api/state HTTP/1.1" 200 -
+23:09:02 [INFO] 127.0.0.1 - - [02/Apr/2026 23:09:02] "GET /api/state HTTP/1.1" 200 -
+23:09:07 [INFO] 127.0.0.1 - - [02/Apr/2026 23:09:07] "GET /api/state HTTP/1.1" 200 -
+23:09:12 [INFO] 127.0.0.1 - - [02/Apr/2026 23:09:12] "GET /api/state HTTP/1.1" 200 -
+23:09:17 [INFO] 127.0.0.1 - - [02/Apr/2026 23:09:17] "GET /api/state HTTP/1.1" 200 -
+23:09:22 [INFO] 127.0.0.1 - - [02/Apr/2026 23:09:22] "GET /api/state HTTP/1.1" 200 -
+23:09:27 [INFO] 127.0.0.1 - - [02/Apr/2026 23:09:27] "GET /api/state HTTP/1.1" 200 -
+23:09:33 [INFO] 127.0.0.1 - - [02/Apr/2026 23:09:33] "GET /api/state HTTP/1.1" 200 -
+23:09:37 [INFO] 127.0.0.1 - - [02/Apr/2026 23:09:37] "GET /api/state HTTP/1.1" 200 -
+23:09:43 [INFO] 127.0.0.1 - - [02/Apr/2026 23:09:43] "GET /api/state HTTP/1.1" 200 -
+23:09:47 [INFO] 127.0.0.1 - - [02/Apr/2026 23:09:47] "GET /api/state HTTP/1.1" 200 -
+23:09:53 [INFO] 127.0.0.1 - - [02/Apr/2026 23:09:53] "GET /api/state HTTP/1.1" 200 -
+23:09:57 [INFO] 127.0.0.1 - - [02/Apr/2026 23:09:57] "GET /api/state HTTP/1.1" 200 -
+23:10:03 [INFO] 127.0.0.1 - - [02/Apr/2026 23:10:03] "GET /api/state HTTP/1.1" 200 -
+23:10:07 [INFO] 127.0.0.1 - - [02/Apr/2026 23:10:07] "GET /api/state HTTP/1.1" 200 -
+23:10:13 [INFO] 127.0.0.1 - - [02/Apr/2026 23:10:13] "GET /api/state HTTP/1.1" 200 -
+23:10:17 [INFO] 127.0.0.1 - - [02/Apr/2026 23:10:17] "GET /api/state HTTP/1.1" 200 -
+23:10:23 [INFO] 127.0.0.1 - - [02/Apr/2026 23:10:23] "GET /api/state HTTP/1.1" 200 -
+23:10:56 [INFO] 127.0.0.1 - - [02/Apr/2026 23:10:56] "GET /api/state HTTP/1.1" 200 -
+23:11:56 [INFO] 127.0.0.1 - - [02/Apr/2026 23:11:56] "GET /api/state HTTP/1.1" 200 -
+23:12:55 [INFO] 127.0.0.1 - - [02/Apr/2026 23:12:55] "GET /api/state HTTP/1.1" 200 -
+23:13:56 [INFO] 127.0.0.1 - - [02/Apr/2026 23:13:56] "GET /api/state HTTP/1.1" 200 -
+23:14:55 [INFO] 127.0.0.1 - - [02/Apr/2026 23:14:55] "GET /api/state HTTP/1.1" 200 -
+23:15:10 [INFO] 127.0.0.1 - - [02/Apr/2026 23:15:10] "GET /api/state HTTP/1.1" 200 -
+23:15:12 [INFO] 127.0.0.1 - - [02/Apr/2026 23:15:12] "GET /api/state HTTP/1.1" 200 -
+23:15:18 [INFO] 127.0.0.1 - - [02/Apr/2026 23:15:18] "GET /api/state HTTP/1.1" 200 -
+23:15:22 [INFO] 127.0.0.1 - - [02/Apr/2026 23:15:22] "GET /api/state HTTP/1.1" 200 -
+23:15:28 [INFO] 127.0.0.1 - - [02/Apr/2026 23:15:28] "GET /api/state HTTP/1.1" 200 -
+23:15:32 [INFO] 127.0.0.1 - - [02/Apr/2026 23:15:32] "GET /api/state HTTP/1.1" 200 -
+23:15:38 [INFO] 127.0.0.1 - - [02/Apr/2026 23:15:38] "GET /api/state HTTP/1.1" 200 -
+23:15:42 [INFO] 127.0.0.1 - - [02/Apr/2026 23:15:42] "GET /api/state HTTP/1.1" 200 -
+23:15:48 [INFO] 127.0.0.1 - - [02/Apr/2026 23:15:48] "GET /api/state HTTP/1.1" 200 -
+23:15:52 [INFO] 127.0.0.1 - - [02/Apr/2026 23:15:52] "GET /api/state HTTP/1.1" 200 -
+23:15:58 [INFO] 127.0.0.1 - - [02/Apr/2026 23:15:58] "GET /api/state HTTP/1.1" 200 -
+23:16:02 [INFO] 127.0.0.1 - - [02/Apr/2026 23:16:02] "GET /api/state HTTP/1.1" 200 -
+23:16:08 [INFO] 127.0.0.1 - - [02/Apr/2026 23:16:08] "GET /api/state HTTP/1.1" 200 -
+23:16:56 [INFO] 127.0.0.1 - - [02/Apr/2026 23:16:56] "GET /api/state HTTP/1.1" 200 -
+23:17:56 [INFO] 127.0.0.1 - - [02/Apr/2026 23:17:56] "GET /api/state HTTP/1.1" 200 -
+23:19:13 [INFO] Scheduler: scan every 15 min — first scan starting now
+23:19:13 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.153:5000
+23:19:13 [INFO] [33mPress CTRL+C to quit[0m
+23:19:34 [ERROR] HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: TATAMOTORS.NS"}}}
+23:19:35 [ERROR] $TATAMOTORS.NS: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+23:19:35 [WARNING] TATAMOTORS.NS: No data returned (possibly delisted).
+23:19:42 [INFO] 127.0.0.1 - - [02/Apr/2026 23:19:42] "GET / HTTP/1.1" 200 -
+23:19:44 [INFO] Scan done — 5 signal(s) from 50 stocks.
+23:19:44 [INFO] CSV saved → results/signals_2026-04-02_23-19.csv
+23:19:44 [INFO] Desktop notification sent via plyer.
+23:19:56 [INFO] 127.0.0.1 - - [02/Apr/2026 23:19:56] "GET /api/state HTTP/1.1" 200 -
+23:20:17 [INFO] 127.0.0.1 - - [02/Apr/2026 23:20:17] "GET /api/state HTTP/1.1" 200 -
+23:20:17 [INFO] 127.0.0.1 - - [02/Apr/2026 23:20:17] "GET /api/state HTTP/1.1" 200 -
+23:20:18 [INFO] 127.0.0.1 - - [02/Apr/2026 23:20:18] "GET / HTTP/1.1" 200 -
+23:20:19 [INFO] 127.0.0.1 - - [02/Apr/2026 23:20:19] "GET /api/state HTTP/1.1" 200 -
+23:20:24 [INFO] 127.0.0.1 - - [02/Apr/2026 23:20:24] "GET /api/state HTTP/1.1" 200 -
+23:20:28 [INFO] 127.0.0.1 - - [02/Apr/2026 23:20:28] "GET /api/state HTTP/1.1" 200 -
+23:20:34 [INFO] 127.0.0.1 - - [02/Apr/2026 23:20:34] "GET /api/state HTTP/1.1" 200 -
+23:20:38 [INFO] 127.0.0.1 - - [02/Apr/2026 23:20:38] "GET /api/state HTTP/1.1" 200 -
+23:20:44 [INFO] 127.0.0.1 - - [02/Apr/2026 23:20:44] "GET /api/state HTTP/1.1" 200 -
+23:20:48 [INFO] 127.0.0.1 - - [02/Apr/2026 23:20:48] "GET /api/state HTTP/1.1" 200 -
+23:20:54 [INFO] 127.0.0.1 - - [02/Apr/2026 23:20:54] "GET /api/state HTTP/1.1" 200 -
+23:20:58 [INFO] 127.0.0.1 - - [02/Apr/2026 23:20:58] "GET /api/state HTTP/1.1" 200 -
+23:21:04 [INFO] 127.0.0.1 - - [02/Apr/2026 23:21:04] "GET /api/state HTTP/1.1" 200 -
+23:21:08 [INFO] 127.0.0.1 - - [02/Apr/2026 23:21:08] "GET /api/state HTTP/1.1" 200 -
+23:21:14 [INFO] 127.0.0.1 - - [02/Apr/2026 23:21:14] "GET /api/state HTTP/1.1" 200 -
+23:21:18 [INFO] 127.0.0.1 - - [02/Apr/2026 23:21:18] "GET /api/state HTTP/1.1" 200 -
+23:21:24 [INFO] 127.0.0.1 - - [02/Apr/2026 23:21:24] "GET /api/state HTTP/1.1" 200 -
+23:21:28 [INFO] 127.0.0.1 - - [02/Apr/2026 23:21:28] "GET /api/state HTTP/1.1" 200 -
+23:21:34 [INFO] 127.0.0.1 - - [02/Apr/2026 23:21:34] "GET /api/state HTTP/1.1" 200 -
+23:21:38 [INFO] 127.0.0.1 - - [02/Apr/2026 23:21:38] "GET /api/state HTTP/1.1" 200 -
+23:21:44 [INFO] 127.0.0.1 - - [02/Apr/2026 23:21:44] "GET /api/state HTTP/1.1" 200 -
+23:21:48 [INFO] 127.0.0.1 - - [02/Apr/2026 23:21:48] "GET /api/state HTTP/1.1" 200 -
+23:21:54 [INFO] 127.0.0.1 - - [02/Apr/2026 23:21:54] "GET /api/state HTTP/1.1" 200 -
+23:21:58 [INFO] 127.0.0.1 - - [02/Apr/2026 23:21:58] "GET /api/state HTTP/1.1" 200 -
+23:22:04 [INFO] 127.0.0.1 - - [02/Apr/2026 23:22:04] "GET /api/state HTTP/1.1" 200 -
+23:22:08 [INFO] 127.0.0.1 - - [02/Apr/2026 23:22:08] "GET /api/state HTTP/1.1" 200 -
+23:22:14 [INFO] 127.0.0.1 - - [02/Apr/2026 23:22:14] "GET /api/state HTTP/1.1" 200 -
+23:22:18 [INFO] 127.0.0.1 - - [02/Apr/2026 23:22:18] "GET /api/state HTTP/1.1" 200 -
+23:22:24 [INFO] 127.0.0.1 - - [02/Apr/2026 23:22:24] "GET /api/state HTTP/1.1" 200 -
+23:22:28 [INFO] 127.0.0.1 - - [02/Apr/2026 23:22:28] "GET /api/state HTTP/1.1" 200 -
+23:22:34 [INFO] 127.0.0.1 - - [02/Apr/2026 23:22:34] "GET /api/state HTTP/1.1" 200 -
+23:22:38 [INFO] 127.0.0.1 - - [02/Apr/2026 23:22:38] "GET /api/state HTTP/1.1" 200 -
+23:22:44 [INFO] 127.0.0.1 - - [02/Apr/2026 23:22:44] "GET /api/state HTTP/1.1" 200 -
+23:22:48 [INFO] 127.0.0.1 - - [02/Apr/2026 23:22:48] "GET /api/state HTTP/1.1" 200 -
+23:22:54 [INFO] 127.0.0.1 - - [02/Apr/2026 23:22:54] "GET /api/state HTTP/1.1" 200 -
+23:22:58 [INFO] 127.0.0.1 - - [02/Apr/2026 23:22:58] "GET /api/state HTTP/1.1" 200 -
+23:23:56 [INFO] 127.0.0.1 - - [02/Apr/2026 23:23:56] "GET /api/state HTTP/1.1" 200 -
+23:24:55 [INFO] 127.0.0.1 - - [02/Apr/2026 23:24:55] "GET /api/state HTTP/1.1" 200 -
+23:24:59 [INFO] 127.0.0.1 - - [02/Apr/2026 23:24:59] "GET /api/state HTTP/1.1" 200 -
+23:25:03 [INFO] 127.0.0.1 - - [02/Apr/2026 23:25:03] "GET /api/state HTTP/1.1" 200 -
+23:25:09 [INFO] 127.0.0.1 - - [02/Apr/2026 23:25:09] "GET /api/state HTTP/1.1" 200 -
+23:25:13 [INFO] 127.0.0.1 - - [02/Apr/2026 23:25:13] "GET /api/state HTTP/1.1" 200 -
+23:25:19 [INFO] 127.0.0.1 - - [02/Apr/2026 23:25:19] "GET /api/state HTTP/1.1" 200 -
+23:25:23 [INFO] 127.0.0.1 - - [02/Apr/2026 23:25:23] "GET /api/state HTTP/1.1" 200 -
+23:25:29 [INFO] 127.0.0.1 - - [02/Apr/2026 23:25:29] "GET /api/state HTTP/1.1" 200 -
+23:25:33 [INFO] 127.0.0.1 - - [02/Apr/2026 23:25:33] "GET /api/state HTTP/1.1" 200 -
+23:25:39 [INFO] 127.0.0.1 - - [02/Apr/2026 23:25:39] "GET /api/state HTTP/1.1" 200 -
+23:25:43 [INFO] 127.0.0.1 - - [02/Apr/2026 23:25:43] "GET /api/state HTTP/1.1" 200 -
+23:25:49 [INFO] 127.0.0.1 - - [02/Apr/2026 23:25:49] "GET /api/state HTTP/1.1" 200 -
+23:25:53 [INFO] 127.0.0.1 - - [02/Apr/2026 23:25:53] "GET /api/state HTTP/1.1" 200 -
+23:25:59 [INFO] 127.0.0.1 - - [02/Apr/2026 23:25:59] "GET /api/state HTTP/1.1" 200 -
+23:26:55 [INFO] 127.0.0.1 - - [02/Apr/2026 23:26:55] "GET /api/state HTTP/1.1" 200 -
+23:27:22 [INFO] 127.0.0.1 - - [02/Apr/2026 23:27:22] "GET /api/state HTTP/1.1" 200 -
